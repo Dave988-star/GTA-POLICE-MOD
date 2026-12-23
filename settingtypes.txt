@@ -1,0 +1,22 @@
+gta_police_enabled (Enable GTA Police) bool true
+gta_police_dispatch_interval (Dispatch interval) float 8 2 60
+gta_police_wanted_decay_delay (Wanted decay delay) float 45 5 600
+gta_police_wanted_decay_interval (Wanted decay interval) float 30 5 300
+gta_police_police_speed (Police movement speed) float 3.5 1 8
+gta_police_detection_radius (Police detection radius) float 28 8 80
+gta_police_max_units_per_player (Maximum police units per player) int 6 1 20
+gta_police_arrest_distance (Arrest distance) float 2.5 1 5
+gta_police_witness_radius (Civilian witness radius) float 22 5 60
+gta_police_witness_chance (Witness reporting chance percent) int 80 0 100
+gta_police_search_duration (Police search duration) float 50 5 300
+gta_police_witness_scan_interval (NPC scan interval) float 2 1 10
+
+gta_police_patrol_speed (Police patrol walking speed) float 2.2 1 6
+
+gta_police_rapid_speed (Rapid response walking speed) float 4.4 1 8
+gta_police_heavy_speed (Tactical response walking speed) float 3.0 1 8
+gta_police_vehicle_call_level (Wanted level required for vehicle request) int 3 1 6
+gta_police_vehicle_call_cooldown (Vehicle request cooldown) float 35 5 300
+
+# v0.8 native police cruiser
+gta_police_cruiser_speed (Police cruiser maximum speed) float 5.2 2 10
